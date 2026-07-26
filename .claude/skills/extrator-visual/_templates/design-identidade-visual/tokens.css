@@ -1,0 +1,159 @@
+/* ==========================================================================
+   TOKENS — O ÚNICO ARQUIVO QUE MUDA NUMA MARCA NOVA
+   ==========================================================================
+   Bloco 1 (PALETA) e bloco 2 (TIPOGRAFIA) são pra editar.
+   Os blocos 3 e 4 são derivados: não precisam ser tocados — eles se
+   recalculam sozinhos a partir dos canais RGB definidos no bloco 1.
+
+   Por que canais RGB soltos (`0,31,53`) e não hex? Porque assim a mesma
+   cor serve pra fundo sólido `rgb(var(--c-dark))` e pra transparência
+   `rgba(var(--c-dark),.13)`. Sem isso, cada borda e sombra vira um valor
+   fixo que escapa da troca de paleta.
+   ========================================================================== */
+
+:root{
+
+  /* ---- 1. PALETA — troque estes 11 valores --------------------------- */
+
+  --c-dark:        0,31,53;      /* fundo escuro principal                */
+  --c-light:       245,244,243;  /* fundo claro (off-white, nunca #fff)   */
+  --c-accent:      185,145,91;   /* destaque: acento, CTA, régua, bullet  */
+  --c-support-1:   24,69,96;     /* apoio 1: estados secundários          */
+  --c-support-2:   232,238,242;  /* apoio 2: cards e respiro no claro     */
+  --c-rare:        68,27,27;     /* acento raro: impacto/alerta, máx. 8%  */
+
+  --c-abyss:       5,15,23;      /* fundo interno do terminal (mais escuro
+                                    que o fundo escuro, nunca preto puro) */
+  --c-accent-soft: 217,192,154;  /* fim claro do gradiente de marca       */
+  --c-cta-mid:     12,42,65;     /* meio do gradiente do slide de CTA     */
+  --c-cta-end:     18,50,76;     /* fim do gradiente do slide de CTA      */
+  --c-ok:          139,208,189;  /* estado concluído dentro do terminal   */
+
+
+  /* ---- 2. TIPOGRAFIA — troque as três famílias ----------------------- */
+
+  /* display: headline forte e geométrica; carrega quase tudo             */
+  --f-display: 'Bricolage Grotesque', Arial, sans-serif;
+  /* serif: só o trecho de destaque dentro do título, sempre itálico      */
+  --f-serif:   'Instrument Serif', Georgia, serif;
+  /* mono: tag, kicker, contador, terminal, chips, microtexto técnico     */
+  --f-mono:    'JetBrains Mono', Consolas, monospace;
+
+  --w-display-bold: 800;   /* peso das headlines                          */
+  --w-display-med:  500;   /* peso do corpo e itens de lista              */
+  --w-mono-med:     600;   /* peso da tag e dos rótulos mono              */
+
+
+  /* ==== DAQUI PRA BAIXO É DERIVADO — não precisa editar =============== */
+
+  /* ---- 3. CORES RESOLVIDAS ------------------------------------------ */
+
+  --bg-dark:        rgb(var(--c-dark));
+  --bg-light:       rgb(var(--c-light));
+  --bg-abyss:       rgb(var(--c-abyss));
+  --accent:         rgb(var(--c-accent));
+  --support-1:      rgb(var(--c-support-1));
+  --support-2:      rgb(var(--c-support-2));
+  --rare:           rgb(var(--c-rare));
+  --ok:             rgb(var(--c-ok));
+
+  /* texto sobre fundo escuro */
+  --on-dark:        rgb(var(--c-light));
+  --on-dark-90:     rgba(var(--c-light),.90);
+  --on-dark-82:     rgba(var(--c-light),.82);
+  --on-dark-74:     rgba(var(--c-light),.74);
+  --on-dark-60:     rgba(var(--c-light),.60);
+  --on-dark-55:     rgba(var(--c-light),.55);
+  --on-dark-50:     rgba(var(--c-light),.50);
+  --on-dark-40:     rgba(var(--c-light),.40);
+
+  /* texto sobre fundo claro */
+  --on-light:       rgb(var(--c-dark));
+  --on-light-82:    rgba(var(--c-dark),.82);
+  --on-light-72:    rgba(var(--c-dark),.72);
+  --on-light-66:    rgba(var(--c-dark),.66);
+  --on-light-50:    rgba(var(--c-dark),.50);
+  --on-light-45:    rgba(var(--c-dark),.45);
+
+  /* bordas */
+  --line-dark:        rgba(var(--c-light),.13);
+  --line-dark-soft:   rgba(var(--c-light),.09);
+  --line-dark-strong: rgba(var(--c-light),.17);
+  --line-light:        rgba(var(--c-dark),.13);
+  --line-light-soft:   rgba(var(--c-dark),.10);
+  --line-light-strong: rgba(var(--c-dark),.15);
+
+  /* derivados do acento */
+  --accent-line:  rgba(var(--c-accent),.55);  /* borda do card em foco    */
+  --accent-ring:  rgba(var(--c-accent),.28);  /* anel decorativo          */
+  --accent-halo:  rgba(var(--c-accent),.50);  /* glow da estrela          */
+  --accent-fade:  rgba(var(--c-accent),.35);  /* centro do glow radial    */
+  --accent-null:  rgba(var(--c-accent),0);    /* fim do glow radial       */
+
+  /* trilhos e véus */
+  --track-dark:   rgba(var(--c-light),.16);
+  --track-light:  rgba(var(--c-dark),.13);
+  --scrim:        rgba(var(--c-dark),.45);
+  --veil-top:     rgba(var(--c-dark),.15);
+  --veil-bottom:  rgba(var(--c-dark),.55);
+
+  /* sombras */
+  --shadow-dark:  0 24px 45px rgba(0,0,0,.26);
+  --shadow-light: 0 18px 45px rgba(var(--c-dark),.10);
+
+  /* gradientes */
+  --grad-cta:   linear-gradient(160deg, rgb(var(--c-dark)) 0%,
+                                        rgb(var(--c-cta-mid)) 60%,
+                                        rgb(var(--c-cta-end)) 100%);
+  --grad-brand: linear-gradient(165deg, rgb(var(--c-dark)) 0%,
+                                        rgb(var(--c-accent)) 62%,
+                                        rgb(var(--c-accent-soft)) 100%);
+
+
+  /* ---- 4. MEDIDAS E ESCALA ------------------------------------------ */
+
+  /* canvas — 4:5, o formato do feed. Render em 2x = 2160x2700            */
+  --canvas-w: 1080px;
+  --canvas-h: 1350px;
+
+  --pad-x:      90px;   /* margem lateral, igual em toda a sequência      */
+  --pad-top:    84px;
+  --pad-bottom: 74px;
+  --pad-post:   92px;   /* post único usa padding uniforme                */
+
+  /* escala tipográfica */
+  --fs-h1:       82px;  --lh-h1: 1.02;  --ls-h1: -.035em;
+  --fs-h1-post:  88px;
+  --fs-h1-cta:   76px;
+  --fs-h2:       62px;  --lh-h2: 1.05;  --ls-h2: -.03em;
+  --fs-lead:     30px;
+  --fs-sub:      28px;
+  --fs-list:     33px;
+  --fs-kicker:   20px;
+  --fs-tag:      19px;
+  --fs-handle:   21px;
+  --fs-count:    18px;
+  --fs-term:     25px;
+  --fs-num:     280px;
+  --fs-btn:      24px;
+
+  /* larguras máximas de texto — o que impede a linha de esticar demais   */
+  --max-h1:   900px;
+  --max-h2:   860px;
+  --max-sub:  820px;
+  --max-body: 840px;
+  --max-term: 880px;
+
+  /* raios */
+  --r-card:    16px;
+  --r-card-lg: 18px;
+  --r-button:  10px;
+  --r-chip:    10px;
+  --r-bar:      3px;
+
+  /* trackings mono */
+  --ls-tag:    .28em;
+  --ls-kicker: .28em;
+  --ls-count:  .12em;
+  --ls-label:  .22em;
+}

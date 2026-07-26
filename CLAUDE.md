@@ -113,3 +113,25 @@ Quando o usuário pedir skill nova:
 4. Se a skill precisar de arquivos de apoio (templates, exemplos),
    criar dentro da pasta da skill
 5. Seguir o fluxo da skill-creator nativa do Claude Code
+
+---
+
+## Regras do sistema
+
+- **Git: nunca comitar, dar push ou alterar histórico sem pedido
+  explícito do usuário.** Editar arquivos é livre; commit só quando o
+  usuário pedir (ou via `/salvar`, que é invocado por ele). **Sem
+  exceção instrumental:** mesmo quando um commit parecer etapa
+  necessária de outra tarefa aprovada, PARAR e pedir aprovação antes
+  de comitar.
+- **Falha em serviço externo** (upload, host de imagem, API): tentar de
+  novo várias vezes (3+, com intervalo). Se continuar falhando,
+  perguntar ao usuário como proceder — nunca improvisar um caminho
+  alternativo que envolva commit/push ou outra ação irreversível.
+- **Check-up e limpeza do workspace → `/limpeza`** (inventário,
+  classificação, verificação de documentos, proposta aprovada antes de
+  mover qualquer coisa). Descarte sempre via `lixeira/` com registro no
+  `lixeira/_manifesto.md`; esvaziar a lixeira só com pedido explícito
+  do usuário e quarentena de 14 dias. Um hook técnico
+  (`.claude/hooks/guard-delete.mjs`) exige aprovação manual para
+  qualquer comando de deleção de arquivos.

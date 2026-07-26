@@ -1,0 +1,153 @@
+<meta charset="utf-8">
+<!--
+  MODELO DE CARROSSEL — ponto de partida de uma peça nova.
+  Duplicar este arquivo na pasta da peça, junto com tokens.css,
+  componentes.css e render.js. Trocar o texto e rodar `node render.js`.
+
+  A estrutura já traz: capa, três internos com componentes diferentes,
+  e o CTA. Cada slide tem data-slide-label e cada texto data-edit-id.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="componentes.css">
+<style>
+  /* moldura da área fora do slide — só pra visualizar no navegador */
+  html,body{margin:0;padding:0;background:#14181d}
+</style>
+
+
+<!-- ============ 1 · CAPA ============ -->
+<div class="slide dark" data-slide-label="Capa">
+  <div class="ring"></div>
+  <div class="star"></div>
+
+  <div class="hdr">
+    <span class="tag" data-edit-id="slide1-tag">[ MARCA ]</span>
+    <span class="handle">@handle</span>
+  </div>
+
+  <div class="body">
+    <div class="kick" data-edit-id="slide1-kicker">Kicker da capa</div>
+    <h1 data-edit-id="slide1-headline">Título da capa com um
+      <em data-edit-id="slide1-headline-destaque">destaque</em> curto.</h1>
+    <div class="sub" data-edit-id="slide1-subhead">Linha de apoio: amplia o título sem repetir o que ele já disse.</div>
+  </div>
+
+  <div class="ftr">
+    <div class="bar"><i style="width:20%"></i></div>
+    <span class="count">1/5</span>
+    <span class="chev">›</span>
+  </div>
+</div>
+
+
+<!-- ============ 2 · TESE (texto puro) ============ -->
+<div class="slide light" data-slide-label="Tese">
+  <div class="hdr">
+    <span class="tag">[ MARCA ]</span>
+    <span class="handle">@handle</span>
+  </div>
+
+  <div class="body">
+    <div class="kick" data-edit-id="slide2-kicker">Kicker do slide</div>
+    <h2 data-edit-id="slide2-headline">Título do slide interno.</h2>
+    <div class="lead" data-edit-id="slide2-body">Parágrafo que carrega o argumento do slide. Duas ou três frases no máximo — passou disso, vira dois slides.</div>
+  </div>
+
+  <div class="ftr">
+    <div class="bar"><i style="width:40%"></i></div>
+    <span class="count">2/5</span>
+    <span class="chev">›</span>
+  </div>
+</div>
+
+
+<!-- ============ 3 · DADO (terminal — máx. 1 por peça) ============ -->
+<div class="slide dark" data-slide-label="Dado">
+  <div class="hdr">
+    <span class="tag">[ MARCA ]</span>
+    <span class="handle">@handle</span>
+  </div>
+
+  <div class="body">
+    <div class="kick" data-edit-id="slide3-kicker">Kicker do slide</div>
+    <div class="term">
+      <div class="tb">
+        <i class="c1"></i><i class="c2"></i><i class="c3"></i>
+        <span data-edit-id="slide3-terminal-0">título da janela</span>
+      </div>
+      <div class="tbody">
+        <div data-edit-id="slide3-terminal-1"><span class="p">›</span> comando --exemplo</div>
+        <div data-edit-id="slide3-terminal-2"><span class="k">campo 1 ..</span> valor do primeiro campo</div>
+        <div data-edit-id="slide3-terminal-3"><span class="k">campo 2 ..</span> valor do segundo campo</div>
+        <div data-edit-id="slide3-terminal-4"><span class="k">campo 3 ..</span> <span class="ok">concluído</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ftr">
+    <div class="bar"><i style="width:60%"></i></div>
+    <span class="count">3/5</span>
+    <span class="chev">›</span>
+  </div>
+</div>
+
+
+<!-- ============ 4 · COMPARAÇÃO (componente diferente do anterior) ============ -->
+<div class="slide light" data-slide-label="Comparação">
+  <div class="hdr">
+    <span class="tag">[ MARCA ]</span>
+    <span class="handle">@handle</span>
+  </div>
+
+  <div class="body">
+    <div class="kick" data-edit-id="slide4-kicker">Kicker do slide</div>
+    <h2 data-edit-id="slide4-headline">Título do slide.</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="cn" data-edit-id="slide4-item-1">Opção A</div>
+        <div class="cr">Rótulo</div>
+        <div class="cd">Descrição curta da primeira opção.</div>
+      </div>
+      <div class="card">
+        <div class="cn" data-edit-id="slide4-item-2">Opção B</div>
+        <div class="cr">Rótulo</div>
+        <div class="cd">Descrição curta da segunda opção.</div>
+      </div>
+      <div class="card hero">
+        <div class="cn" data-edit-id="slide4-item-3">Opção C</div>
+        <div class="cr">Em foco</div>
+        <div class="cd">Descrição curta da opção destacada.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ftr">
+    <div class="bar"><i style="width:80%"></i></div>
+    <span class="count">4/5</span>
+    <span class="chev">›</span>
+  </div>
+</div>
+
+
+<!-- ============ 5 · CTA (100% de progresso, sem chevron) ============ -->
+<div class="slide cta" data-slide-label="CTA">
+  <div class="hdr">
+    <span class="tag">[ MARCA ]</span>
+    <span class="handle">@handle</span>
+  </div>
+
+  <div class="body">
+    <img src="logo.png" alt="">
+    <h1 data-edit-id="slide5-headline">Pergunta final que leva à ação.</h1>
+    <span class="btn" data-edit-id="slide5-cta">Texto do botão</span>
+    <div class="ct">@handle</div>
+  </div>
+
+  <div class="ftr">
+    <div class="bar"><i style="width:100%"></i></div>
+    <span class="count">5/5</span>
+  </div>
+</div>

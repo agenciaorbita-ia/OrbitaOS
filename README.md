@@ -4,8 +4,8 @@
 
 Você acaba de instalar o ÓrbitaOS. Em poucos minutos, sua empresa vai
 ter uma memória própria, uma identidade visual aplicada em tudo que
-o sistema gerar, e 15 skills prontas para operar marketing, SEO, anúncios
-e produção sob sua coordenação.
+o sistema gerar, e 17 skills prontas para operar marketing, SEO, anúncios
+e produção sob sua coordenação — mais 4 skills técnicas de apoio.
 
 A seguir, o passo a passo inicial.
 
@@ -56,16 +56,18 @@ monta a memória e configura o sistema. A partir daí, o sistema está pronto pa
 faz commit e push no GitHub · `/atualizar` varre o projeto e atualiza
 a memória · `/novo-projeto` cria uma pasta isolada para cada cliente ou
 iniciativa · `/mapear-rotinas` identifica tarefas repetidas e as
-transforma em skill personalizada.
+transforma em skill personalizada · `/limpeza` faz o check-up do
+workspace e propõe descartes com aprovação — nada é apagado direto,
+tudo passa pela `lixeira/` com registro e quarentena.
 
-**Conteúdo e SEO** — a vitrine pública da empresa
+**Conteúdo e busca** — a vitrine pública da empresa
 `/carrossel` cria carrosséis 1080×1350 com a identidade da marca (com ou
 sem foto gerada por IA) · `/publicar-tema` transforma um tema em artigo de
-blog, carrossel e três legendas prontas · `/seo` executa o fluxo completo
-de 8 etapas (demanda, concorrência, GMB, on-page, conteúdo, ads,
-monitoramento, GEO) · `/responder-avaliacoes` escreve respostas para
-avaliações do Google · `/aprovar-post` publica blog, Instagram e Facebook
-em um único comando.
+blog, carrossel e três legendas prontas · `/seo-geo-aeo` audita o site com
+nota de 0 a 10 e executa a estratégia completa em 8 etapas (demanda,
+concorrência, GMB, on-page, conteúdo, ads, monitoramento e presença em IAs) ·
+`/responder-avaliacoes` escreve respostas para avaliações do Google ·
+`/aprovar-post` publica blog, Instagram e Facebook em um único comando.
 
 **Anúncios pagos** — onde o investimento entra
 `/anuncio-google` monta a campanha completa em CSV pronto para importar
@@ -74,7 +76,16 @@ e devolve um relatório semanal com alertas e recomendações.
 
 **Produção** — ferramentas do dia a dia
 `/analisar-dados` lê CSV, XLSX ou PDF e gera um resumo executivo ·
-`/email-profissional` redige e-mails a partir de contexto livre.
+`/email-profissional` redige e-mails a partir de contexto livre ·
+`/extrator-visual` extrai a identidade visual de um site de referência
+e devolve um brief e um kit de carrossel prontos para uso.
+
+**Apoio técnico** — instaladas junto, acionadas quando fizerem sentido
+`ui-ux-pro-max` (base de estilos, paletas e diretrizes de UX) ·
+`responsive-design` (layouts fluidos) · `react-best-practices` (performance
+React/Next.js, MIT · Vercel) · `humanizer` (remove marcas de texto gerado
+por IA). Úteis quando o trabalho envolver site ou interface; podem ser
+apagadas de `.claude/skills/` se você não for mexer com código.
 
 ---
 

@@ -32,6 +32,10 @@ META_IG_USER_ID=...
 SITE_URL=https://seudominio.com.br
 ```
 
+> O `.env` já está no `.gitignore` — suas chaves nunca sobem para o GitHub pelo
+> `/salvar`. Não remova essa linha do `.gitignore` e nunca cole chaves direto
+> dentro de um script ou de um arquivo de memória.
+
 **Playwright** (pra renderizar HTML em PNG):
 ```bash
 npm install playwright

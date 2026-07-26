@@ -35,7 +35,7 @@ Se o usuário não informou o briefing, perguntar:
 5. **Objetivo:** ligações / WhatsApp / formulário / visita?
 6. **Site/landing page** existe? URL?
 
-Se já existe `marketing/seo/06-google-ads.md` (criado pelo `/seo`), usar como base — pular as perguntas que já foram respondidas lá.
+Se já existe `marketing/seo/06-google-ads.md` (criado pelo `/seo-geo-aeo`), usar como base — pular as perguntas que já foram respondidas lá.
 
 ### Passo 2 — Pesquisa de palavras-chave
 

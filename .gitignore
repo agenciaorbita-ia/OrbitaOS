@@ -1,3 +1,13 @@
+# Segredos — NUNCA versionar. O catálogo de ferramentas manda salvar tokens
+# de API (Cloudflare, OpenAI, Gemini, Meta, Post for Me) neste arquivo.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+token.json
+
 # Sistema operacional
 .DS_Store
 Thumbs.db
@@ -13,6 +23,8 @@ Thumbs.db
 .claude/telemetry/
 .claude/file-history/
 .claude/backups/
+# Permissões e ajustes da sua máquina — pessoais por definição
+.claude/settings.local.json
 
 # Dependências
 node_modules/
@@ -24,3 +36,14 @@ node_modules/
 # Drop zone do usuário (só o README vai versionado)
 dados/*
 !dados/README.md
+
+# Lixeira do /limpeza (descarte em quarentena — só o README vai versionado)
+lixeira/*
+!lixeira/README.md
+
+# Extrator visual — entradas e extrações são locais: material pesado
+# (vídeos, salvamentos do Chrome) e descartável. Versiona só o método:
+# SKILL.md, _templates/, INDEX.md e o LEIA-ME da caixa de entrada.
+.claude/skills/extrator-visual/entradas/*
+!.claude/skills/extrator-visual/entradas/LEIA-ME.md
+.claude/skills/extrator-visual/extracoes/

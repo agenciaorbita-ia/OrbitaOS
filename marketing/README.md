@@ -14,7 +14,8 @@ marketing/
 │       ├── legenda.md
 │       └── legenda-linkedin.md
 │
-├── seo/                         saídas do /seo (8 passos)
+├── seo/                         saídas do /seo-geo-aeo
+│   ├── 00-auditoria.md              diagnóstico do site (SEO · GEO · AEO)
 │   ├── 01-pesquisa-demanda.md
 │   ├── 02-analise-concorrencia.md
 │   ├── 03-google-meu-negocio.md
@@ -34,7 +35,7 @@ marketing/
 ## Como funciona
 
 - **`/carrossel` ou `/publicar-tema`** → cria pasta em `conteudo/<tipo>-<tema>-<data>/`
-- **`/seo`** → preenche os 8 arquivos numerados em `seo/`
+- **`/seo-geo-aeo`** → grava a auditoria em `seo/00-auditoria.md` e preenche os 8 arquivos numerados em `seo/`
 - **`/anuncio-google`** → cria pasta em `campanhas/google-ads-<data>/` com CSVs
 - **`/relatorio-ads`** → cria arquivo em `campanhas/relatorios/<data>-relatorio.md`
 - **`/responder-avaliacoes`** → opcionalmente salva histórico em `avaliacoes-google/`

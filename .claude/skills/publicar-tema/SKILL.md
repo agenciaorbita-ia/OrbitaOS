@@ -15,7 +15,7 @@ Skill orquestradora. Recebe um tema → entrega artigo no blog + carrossel + 3 l
 
 ## Dependências
 
-- **Estratégia de conteúdo:** `marketing/seo/05-estrategia-conteudo.md` (lista mestra de temas, criada pelo `/seo`)
+- **Estratégia de conteúdo:** `marketing/seo/05-estrategia-conteudo.md` (lista mestra de temas, criada pelo `/seo-geo-aeo`)
 - **Outras pesquisas SEO:** `marketing/seo/01-pesquisa-demanda.md`, `02-analise-concorrencia.md`, `08-geo-otimizacao-ia.md`
 - **Skill carrossel:** `.claude/skills/carrossel/SKILL.md` — usar para a etapa do carrossel
 - **Site (blog):** `site/` — destino dos artigos. Estrutura comum: Astro em `site/astro-site/src/content/blog/`, ou WordPress, ou outro. Se ainda não tiver site, perguntar antes
